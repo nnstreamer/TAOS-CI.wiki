@@ -3,7 +3,7 @@ Welcome to the TAOS-CI wiki!
 ## CI Server
  * CI Bot ID for webhook API
    * nnstreamer repository: https://github.com/nnsuite-ci
-   * TAOS-CI repostiroy: https://github.com/taos-ci
+   * TAOS-CI repostiroy: https://github.com/taos-ci (email: invain@naver.com)
  * TAOS Web Server: http://nnsuite.mooo.com (It is published via http://freedns.afraid.org)
 
 ## How to re-trigger a CI Bot in case of a CI error
