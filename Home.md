@@ -5,6 +5,8 @@ Welcome to the TAOS-CI wiki!
    * nnstreamer repository: https://github.com/nnsuite-ci
    * TAOS-CI repostiroy: https://github.com/taos-ci (email: invain@naver.com)
  * TAOS Web Server: http://nnsuite.mooo.com (It is issued by http://freedns.afraid.org)
+ * Tool to import github issue and pull request: 
+   * https://github.com/leemgs/github-issues-import-ng
 
 ## How to re-trigger a CI Bot in case of a CI error
 Sometimes, contributors meet unexpected CI failure even though they submit correct PRs. In this case, please re-trigger CI checker by appending `@open sesame mm/dd hh/mm` of your PR title. Note that re-execution of CI checkers is dependent on `@open sesame mm/dd hh/mm` writing style of PR title whenever you try to edit PR title or edit PR body.
