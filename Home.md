@@ -9,7 +9,7 @@ Welcome to the TAOS-CI wiki!
    * https://github.com/leemgs/github-issues-import-ng
 
 ## How to re-trigger a CI Bot in case of a CI error
-Sometimes, contributors meet unexpected CI failure even though they submit correct PRs. In this case, please re-trigger CI checker by appending `@open sesame mm/dd hh/mm` of your PR title. Note that re-execution of CI checkers is dependent on `@open sesame mm/dd hh/mm` writing style of PR title whenever you try to edit PR title or edit PR body.
+Sometimes, contributors meet unexpected CI failure even though they submit correct PRs. In this case, please re-trigger CI checker by appending `@open sesame mm/dd hh:mm` of your PR title. Note that re-execution of CI checkers is dependent on `@open sesame mm/dd hh:mm` writing style of PR title whenever you try to edit PR title or edit PR body.
 * Before: [segmentation] update model & change IPC
 * After: [segmentation] update model & change IPC `- @open sesame 08/15 18:27`
 
