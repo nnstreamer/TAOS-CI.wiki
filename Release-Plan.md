@@ -10,6 +10,11 @@ The roadmap covers the next year and has the following important milestones, whi
 
 ## TAOS-CI 1.1, Oct 2018
 - spelling check
+- support easy-setting with configuration files
+- and so on 
+
+## TAOS-CI 2.x, Oct 2018
+- gitlab.com support
 - and so on 
 
 # Past Releases
