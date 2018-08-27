@@ -2,7 +2,7 @@
 
 This is the current plan what will be done by the current build service development team. Please understand the dates as target estimations, but not as guaranteed dates. Some functionality might arrive earlier, while other features may need some more time.
 
-We are also to happy to help anyone to start working on any of these functionalities, if you would like to see it earlier available. Please drop a mail in that case to mailto:opensuse-buildservice@opensuse.org.
+We are also to happy to help anyone to start working on any of these functionalities, if you would like to see it earlier available. Please write your opinion in issue page.
 
 The roadmap covers the next year and has the following important milestones, which are explained in more detail below. 
 
