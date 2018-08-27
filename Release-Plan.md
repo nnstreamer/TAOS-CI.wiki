@@ -11,7 +11,7 @@ The roadmap covers the next year and has the following important milestones, whi
 - support easy-setting with configuration files
 
 
-## TAOS-CI 2.x, Oct 2018
+## TAOS-CI 2.x, Jun 2019
 - gitlab.com support
 
 
