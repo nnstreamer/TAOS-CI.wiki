@@ -1,4 +1,6 @@
 Welcome to the TAOS-CI wiki!
+## Release Plan
+ * https://github.com/nnsuite/TAOS-CI/wiki/Release-Plan
 
 ## CI Server
  * CI Bot ID for webhook API
