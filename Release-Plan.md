@@ -8,13 +8,13 @@ The roadmap covers the next year and has the following important milestones, whi
 
 # Upcoming Releases
 
-## OBS 1.1, Oct 2018
+## TAOS-CI 1.1, Oct 2018
 - spelling check
 - and so on 
 
 # Past Releases
 
-## OBS 1.0, Aug 2018
+## TAOS-CI 1.0, Aug 2018
 - Support a plug-in interface
 - Minimize a nonproductive review process
 - Provide a test automation (both build and run)
