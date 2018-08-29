@@ -10,6 +10,7 @@ The roadmap covers the next year and has the following important milestones, whi
 - add spelling check, [issue #168](https://github.com/nnsuite/TAOS-CI/issues/168)
 - support easy-setting with configuration files
 - changed folder structure: replaced 'standalone' with 'taos'
+- Add nnstreamer apptest module
 - ...
 
 ## TAOS-CI 1.2, Dec 2018
