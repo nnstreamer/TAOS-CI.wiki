@@ -9,10 +9,11 @@ The roadmap covers the next year and has the following important milestones, whi
 ## TAOS-CI 1.1, Oct 2018
 - add spelling check
 - support easy-setting with configuration files
-
+- changed folder structure: replaced 'standalone' with 'taos'
 
 ## TAOS-CI 2.x, Jun 2019
-- gitlab.com support
+- support gitlab.com
+- support Android package builder
 
 
 # Past Releases
