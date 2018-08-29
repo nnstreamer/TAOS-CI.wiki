@@ -7,7 +7,7 @@ The roadmap covers the next year and has the following important milestones, whi
 # Upcoming Releases
 
 ## TAOS-CI 1.1, Oct 2018
-- add spelling check (https://github.com/nnsuite/TAOS-CI/issues/168)
+- add spelling check [issue #168](https://github.com/nnsuite/TAOS-CI/issues/168)
 - support easy-setting with configuration files
 - changed folder structure: replaced 'standalone' with 'taos'
 
