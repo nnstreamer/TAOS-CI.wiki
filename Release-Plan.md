@@ -7,9 +7,14 @@ The roadmap covers the next year and has the following important milestones, whi
 # Upcoming Releases
 
 ## TAOS-CI 1.1, Oct 2018
-- add spelling check [issue #168](https://github.com/nnsuite/TAOS-CI/issues/168)
+- add spelling check, [issue #168](https://github.com/nnsuite/TAOS-CI/issues/168)
 - support easy-setting with configuration files
 - changed folder structure: replaced 'standalone' with 'taos'
+- ...
+
+## TAOS-CI 1.2, Dec 2018
+- Add a module to support gcov/lgov in plugin-base, [issue #126](https://github.com/nnsuite/TAOS-CI/issues/126)
+- ...
 
 ## TAOS-CI 2.x, Jun 2019
 - support gitlab.com
