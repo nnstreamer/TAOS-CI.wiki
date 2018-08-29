@@ -7,7 +7,7 @@ Welcome to the TAOS-CI wiki!
    * nnstreamer repository: https://github.com/nnsuite-ci
    * TAOS-CI repostiroy: https://github.com/taos-ci (email: invain@naver.com)
  * TAOS Web Server: http://nnsuite.mooo.com (It is issued by http://freedns.afraid.org)
- * Tool to import github issue and pull request from github enterprise to github.com: 
+ * A tool to import a github issue and pull request from github enterprise to github.com: 
    * https://github.com/leemgs/github-issues-import-ng
 
 ## How to re-trigger a CI Bot in case of a CI error
