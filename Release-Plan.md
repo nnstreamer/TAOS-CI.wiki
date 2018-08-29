@@ -7,7 +7,7 @@ The roadmap covers the next year and has the following important milestones, whi
 # Upcoming Releases
 
 ## TAOS-CI 1.1, Oct 2018
-- add spelling check
+- add spelling check #168
 - support easy-setting with configuration files
 - changed folder structure: replaced 'standalone' with 'taos'
 
