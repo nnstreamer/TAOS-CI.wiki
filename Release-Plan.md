@@ -18,6 +18,9 @@ The roadmap covers the next year and has the following important milestones, whi
 - Support an encrypter to hide content of configuration files
 - ...
 
+## TAOS-CI 1.5, Jan 2019
+- Support Android builder (case study: NNStreamer)
+
 ## TAOS-CI 2.x, Jun 2019
 - support gitlab.com
 - support Android package builder
