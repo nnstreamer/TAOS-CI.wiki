@@ -16,6 +16,8 @@ The roadmap covers the next year and has the following important milestones, whi
 ## TAOS-CI 1.2, Dec 2018
 - Add a module to support gcov/lgov in plugin-base, [issue #126](https://github.com/nnsuite/TAOS-CI/issues/126)
 - Support an encrypter to hide content of configuration files
+- Easy installation
+- Improve security of audit checker
 - ...
 
 ## TAOS-CI 1.5, Jan 2019
