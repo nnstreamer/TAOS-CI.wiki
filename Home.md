@@ -4,9 +4,11 @@ Welcome to the TAOS-CI wiki!
 
 ## CI Server
  * CI Bot ID for webhook API
-   * nnstreamer repository: https://github.com/nnsuite-ci
+   * nnstreamer repository: https://github.com/nnsuite-ci (by Sewon Oh)
    * TAOS-CI repostiroy: https://github.com/taos-ci (email: invain@naver.com)
- * TAOS Web Server: http://nnsuite.mooo.com (It is issued by http://freedns.afraid.org)
+ * CI Web Server: 
+   * http://nnsuite.mooo.com (Sewon Oh has issued at http://freedns.afraid.org)
+   * http://taos-ci.mooo.com (Sewon Oh has issued at http://freedns.afraid.org)
  * A tool to import a github issue and pull request from github enterprise to github.com: 
    * https://github.com/leemgs/github-issues-import-ng
 
