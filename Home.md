@@ -38,6 +38,7 @@ No | Group | Checker | Author | Description
 12 | Format | rpm-spec | @geunsik-lim | `git show --pretty="format:" --name-only --diff-filter=AMRC`, It is a tool for checking common errors in rpm packages. It can be used to test individual packages and spec files before uploading or to check an entire distribution.
 13 | Format | cppcheck | @geunsik-lim | `git show --pretty="format:" --name-only --diff-filter=AMRC`, Cppcheck is a static analysis tool for C/C++ code. It provides unique code analysis to detect bugs and focuses on detecting undefined behavior and dangerous coding constructs. The goal is to detect only real errors in the code (i.e. have very few false positives).
 14 | Format | pylint | @geunsik-lim | `git show --pretty="format:" --name-only --diff-filter=AMRC`, It looks for programming errors, helps enforcing a coding standard and sniffs for some python code smells (as defined in Martin Fowler’s Refactoring book). Pylint is a source code, bug and quality checker for the Python programming language. It follows the style recommended by PEP 8, the Python style guide.
+15 | Format | indent | @geunsik-lim | `git ls-files $FILES_IN_COMPILER`, It checks the code formatting style with GNU indent.
 15 | ... | ... | ... |
 
 
