@@ -11,8 +11,8 @@
 ## Practice Stuff
 
 * Case study
-https://github.sec.samsung.net/STAR/VPA-FE
-https://github.com/nnsuite/TAOS-CI
+   * https://github.sec.samsung.net/STAR/VPA-FE
+   * https://github.com/nnsuite/TAOS-CI
 
 * Online manual
    * https://backlog.com/git-tutorial/kr/
@@ -20,8 +20,7 @@ https://github.com/nnsuite/TAOS-CI
    * https://source.tizen.org/documentation/developer-guide/getting-started-guide
 
 
-
-## Action items: Step-by-step prioritization
+## Action items (Step-by-step prioritization)
 1) Use Pull Request (PR, do not use direct merging.!!!)
 2) Enable CI System for Review less, merge faster
 3) Tizen packaging (optional: + debian packaging)
