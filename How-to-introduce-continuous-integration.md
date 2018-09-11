@@ -24,5 +24,7 @@
 1) Use Pull Request (PR, do not use direct merging.!!!)
 2) Enable CI System for Review less, merge faster
 3) Tizen packaging (optional: + debian packaging)
-4) code refactoring (Do not clone sub-folder for another profile/target. If need, utlize git submodule) 
+4) Code refactoring 
+   - Do not clone sub-folder for another profile/target
+   - If need to clone a sub-folder, utlize "git submodule ..." command.
 5) Migrate a reository to STAR organization
