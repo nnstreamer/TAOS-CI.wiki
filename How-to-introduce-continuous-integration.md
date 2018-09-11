@@ -1,5 +1,6 @@
 
-## Understanding github/packaging/CI for colloboration
+## Goal
+Let's understand git, github, packaging, and CI for colloboration and productivity
 
 1. Fork a github repository
 2. How to submit pull request (PR)
