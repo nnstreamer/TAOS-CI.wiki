@@ -1,0 +1,29 @@
+
+## Understanding github/packaging/CI for colloboration
+
+1. Fork a github repository
+2. How to submit pull request (PR)
+3. How to do Tizen packaging 
+  (e.g., VD/DTV, DA/FamilyHUB, and MD/Watch)
+4. How to Review less, merge faster (TAOS-CI)
+5. Practice (e.g., https://github.com/nnsuite/nnstreamer)
+
+## Practice Stuff
+
+* Case study
+https://github.sec.samsung.net/STAR/VPA-FE
+https://github.com/nnsuite/TAOS-CI
+
+* Online manual
+   * https://backlog.com/git-tutorial/kr/
+   * https://guides.github.com/
+   * https://source.tizen.org/documentation/developer-guide/getting-started-guide
+
+
+
+## Action items: Step-by-step prioritization
+1) Use Pull Request (PR, do not use direct merging.!!!)
+2) Enable CI System for Review less, merge faster
+3) Tizen packaging (optional: + debian packaging)
+4) code refactoring (Do not clone sub-folder for another profile/target. If need, utlize git submodule) 
+5) Migrate a reository to STAR organization
