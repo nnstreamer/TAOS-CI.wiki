@@ -12,8 +12,8 @@ Let's understand git, github, packaging, and CI for colloboration and productivi
 ## Practice Stuff
 
 * Case study
-   * https://github.sec.samsung.net/STAR/VPA-FE
    * https://github.com/nnsuite/TAOS-CI
+   * Your github repository
 
 * Online manual
    * https://backlog.com/git-tutorial/kr/
