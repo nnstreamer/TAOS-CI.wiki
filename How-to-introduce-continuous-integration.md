@@ -15,7 +15,7 @@ Let's understand git, github, packaging, and CI to improve colloboration and pro
 
 * Case study
    * https://github.com/nnsuite/TAOS-CI
-   * Your github repository
+   * Create your own github repository
 
 * Online manual
    * git - https://backlog.com/git-tutorial/kr/
