@@ -2,6 +2,8 @@
 ## Goal
 Let's understand git, github, packaging, and CI to improve colloboration and productivity.
 
+**"Review less, merge faster"**
+
 1. Fork a github repository
 2. How to submit pull request (PR)
 3. How to do Tizen packaging 
