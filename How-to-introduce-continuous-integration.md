@@ -16,9 +16,10 @@ Let's understand git, github, packaging, and CI to improve colloboration and pro
    * Your github repository
 
 * Online manual
-   * https://backlog.com/git-tutorial/kr/
-   * https://guides.github.com/
-   * https://source.tizen.org/documentation/developer-guide/getting-started-guide
+   * git - https://backlog.com/git-tutorial/kr/
+   * github - https://guides.github.com/
+   * Tizen/gbs - https://source.tizen.org/documentation/developer-guide/getting-started-guide
+   * RPM packaging - http://ftp.rpm.org/max-rpm/index.html
 
 
 ## Action items (Step-by-step prioritization)
