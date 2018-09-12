@@ -21,8 +21,9 @@ Let's understand git, github, packaging, and CI to improve colloboration and pro
    * git - https://backlog.com/git-tutorial/kr/
    * github - https://guides.github.com/
    * Tizen/gbs - https://source.tizen.org/documentation/developer-guide/getting-started-guide
-   * RPM packaging - http://ftp.rpm.org/max-rpm/index.html
-
+   * Packaging
+      * RPM packaging - http://ftp.rpm.org/max-rpm/index.html
+      * Ubuntu/debuild - https://www.debian.org/doc/manuals/maint-guide/dreq.en.html#copyright
 
 ## Action items (Step-by-step prioritization)
 1) Use Pull Request (PR, do not use direct merging.!!!)
