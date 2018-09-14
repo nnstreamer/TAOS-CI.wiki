@@ -33,3 +33,12 @@ Let's understand git, github, packaging, and CI to improve colloboration and pro
    - Do not clone sub-folder for another profile/target
    - If need to clone a sub-folder, utlize "git submodule ..." command.
 5) Migrate a reository to STAR organization
+
+
+## 5 intangible benefits of code reviews
+1. Code reviews promote openness
+2. Code reviews raise team standards
+3. Code reviews propel teamwork
+4. Code reviews keep security top-of-mind
+5. Code reviews frame social recognition
+
