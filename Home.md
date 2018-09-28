@@ -39,7 +39,8 @@ No | Group | Checker | Author | Description
 13 | Format | cppcheck | @geunsik-lim | `git show --pretty="format:" --name-only --diff-filter=AMRC`, Cppcheck is a static analysis tool for C/C++ code. It provides unique code analysis to detect bugs and focuses on detecting undefined behavior and dangerous coding constructs. The goal is to detect only real errors in the code (i.e. have very few false positives).
 14 | Format | pylint | @geunsik-lim | `git show --pretty="format:" --name-only --diff-filter=AMRC`, It looks for programming errors, helps enforcing a coding standard and sniffs for some python code smells (as defined in Martin Fowler’s Refactoring book). Pylint is a source code, bug and quality checker for the Python programming language. It follows the style recommended by PEP 8, the Python style guide.
 15 | Format | indent | @geunsik-lim | `git ls-files $FILES_IN_COMPILER`, It checks the code formatting style with GNU indent.
-16 | ... | ... | ... |
+16 | Audit | apptest | @ohsewon | It is a test for nnstreamer. Test a few sample apps linked at https://github.com/nnsuite/nnstreamer/wiki/usage-examples-screenshots. 
+17 | ... | ... | ... |
 
 
 * Todo
