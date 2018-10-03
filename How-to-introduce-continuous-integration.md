@@ -1,6 +1,6 @@
 
 ## Goal
-Let's understand git, github, packaging, and CI to improve colloboration and productivity.
+Let's understand (1) git, (2) github, (3) packaging, and (4) CI to improve colloboration and productivity among the developers while developing embedded software.
 
 **"Review less, merge faster"**
 
