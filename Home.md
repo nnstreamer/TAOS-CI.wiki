@@ -36,7 +36,7 @@ No | Group | Checker | Author | Description
 5 | Format | clang-format | @geunsik-lim | `find, git ls-files $FILES_IN_COMPILER`, clang-format is located in clang/tools/clang-format and can be used to format C/C++/Java/JavaScript/Objective-C/Protobuf code. We have used clang-format to keep a repository with a consistent code style but also avoid as much noise in any code review process. Note that we have checked the coding convention wight clang-format-4.0. If you get the clang-format checker failure, you have to press "Details" from PR status report. Then, run `$patch -p1 < clang-format.patch` command after pressing "report" folder.
 6 | Audit | Build | @geunsik-lim | `git clone`, Builder can execute compilation of All applications.
 7 | Audit | Resource | @jiho-chu | `git clone`, You have to include whole resource files to the RPM package. You can remove uninstalled resources from the repository.
-8 | Format | Doxygen | @geunsik-lim | `git show --pretty="format:" --name-only --diff-filter=AMRC`, You have to include doxygen-style annotations in your source code. For more details, refer to [Doxygen Documentation](https://github.sec.samsung.net/STAR/TAOS-CI/blob/tizen/ci/doc/doxygen-documentation.md).<br><br> In case of C/C++ code, Author must include **@file** and **@brief** tag at least in his/him source code. Author must include **@package** and **@brief** tag at least in his/him source code.
+8 | Format | doxygen-tag| @geunsik-lim | `git show --pretty="format:" --name-only --diff-filter=AMRC`, You have to include doxygen-style annotations in your source code. For more details, refer to [Doxygen Documentation](https://github.sec.samsung.net/STAR/TAOS-CI/blob/tizen/ci/doc/doxygen-documentation.md).<br><br> In case of C/C++ code, Author must include **@file** and **@brief** tag at least in his/him source code. Author must include **@package** and **@brief** tag at least in his/him source code.
 9 | Format | timestamp | @myungjoo-ham | `git show --pretty="%ct" --no-notes -s`, It checks the timestamp of the commit with `git show --pretty=%ct --no-notes -s` command. If files are modified with a future time, you have to synchronize local time of your desktop PC by running `/usr/sbin/ntpdate kr.pool.ntp.org` command.
 10 | Format | hard-coded-path | @myungjoo-ham | `find in /home/`, If you are submitting has hardcoded paths that are not allowed in the source, it reports failure. Please do not hardcode paths.
 11 | Format | executable | @myungjoo-ham | `git show --pretty="format:" --name-only --diff-filter=AMRC`, It checkes executable bits for .cpp, .h, .hpp, .c, .caffemodel, .prototxt, and .txt. If the commit has an invalid executable, please turn the executable bits off.
@@ -45,8 +45,11 @@ No | Group | Checker | Author | Description
 14 | Format | pylint | @geunsik-lim | `git show --pretty="format:" --name-only --diff-filter=AMRC`, It looks for programming errors, helps enforcing a coding standard and sniffs for some python code smells (as defined in Martin Fowler’s Refactoring book). Pylint is a source code, bug and quality checker for the Python programming language. It follows the style recommended by PEP 8, the Python style guide.
 15 | Format | indent | @geunsik-lim | `git ls-files $FILES_IN_COMPILER`, It checks the code formatting style with GNU indent.
 16 | Audit | apptest | @ohsewon | It is a test for nnstreamer. Testing gstreamer pipeline with nnstreamer plugin. For more details, refer to [Sample Apps](https://github.com/nnsuite/nnstreamer/wiki/usage-examples-screenshots).
-17 | ... | ... | ... |
-
+17 | Format | doxygen-build | @geunsik-lim | Check a doxygen grammar if a doxygen can normally generates source code
+18 | Format | sloccount| @geunsik-lim | Count physical source lines of code (SLOC). It is a set of tools for counting physical Source Lines of Code (SLOC) in a large number of languages of a potentially large set of programs.
+19 | Format | misspelling | @geunsik-lim | Check a misspelled statement in a text document file with GNU Aspell. 
+20 | Audit | ... | ... |
+21 | Audit | ... | ... |
 
 * Todo
 
