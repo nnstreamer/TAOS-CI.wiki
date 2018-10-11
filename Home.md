@@ -24,7 +24,7 @@ Sometimes, contributors meet unexpected CI failure even though they submit corre
 
 ## CI Facilities
 There are three groups as follows to support continuous integration among merging, build, and running.
-* Category: Format, Audit
+* Category: Format (before a build), Audit (building and after a build)
 * Running
 
 No | Group | Checker | Author | Description
