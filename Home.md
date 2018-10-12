@@ -48,7 +48,7 @@ No | Group | Checker | Author | Description
 17 | Format | doxygen-build | @geunsik-lim | Check a doxygen grammar if a doxygen can normally generates source code
 18 | Format | sloccount| @geunsik-lim | Count physical source lines of code (SLOC). It is a set of tools for counting physical Source Lines of Code (SLOC) in a large number of languages of a potentially large set of programs.
 19 | Format | misspelling | @geunsik-lim | Check a misspelled statement in a text document file with GNU Aspell. 
-20 | Audit | ... | ... |
+20 | Format | prohibited-words | @geunsik-lim | It to check a prohibited word if there are unnecessary words in the source codes.
 21 | Audit | ... | ... |
 
 * Todo
