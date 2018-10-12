@@ -23,7 +23,7 @@ Sometimes, contributors meet unexpected CI failure even though they submit corre
 * After: [segmentation] update model & change IPC `- @open sesame 08/15 18:27`
 
 ## Plug-in modules
-* [TAOS-CI Plug-in Modules](TAOS-CI Plug-in Modules)
+* [TAOS-CI Plug-in Modules](https://github.com/nnsuite/TAOS-CI/wiki/TAOS-CI-Plug-in-Modules)
 
 
 ## Reference
