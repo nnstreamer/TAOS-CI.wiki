@@ -1,4 +1,7 @@
 Welcome to the TAOS-CI wiki!
+
+<img src=https://user-images.githubusercontent.com/82404/47061963-d170b600-d20e-11e8-886b-7dffd8f68134.png>
+
 ## Release Plan
  * https://github.com/nnsuite/TAOS-CI/wiki/Release-Plan
 
