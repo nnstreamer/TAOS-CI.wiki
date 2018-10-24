@@ -16,21 +16,23 @@ The roadmap covers the next year and has the following important milestones, whi
 
 ## TAOS-CI 1.5, Jan 2019
 - Support Android builder (case study: NNStreamer)
-
-## TAOS-CI 2.x, Jun 2019
-- support gitlab.com
-- support Android package builder
+- Support gitlab.com
+- Support Android package builder
 
 
 # Past Releases
 
 ## TAOS-CI 1.1, Oct 2018
-- Added spelling module, [issue #168](https://github.com/nnsuite/TAOS-CI/issues/168)
-- Added prohibited-words module
+- Added a spelling module, [issue #168](https://github.com/nnsuite/TAOS-CI/issues/168)
+- Added a prohibited-words module
+- Added a sloccount module
+- Added a doxygen build module
 - Supported easy-setting with configuration files
 - Changed folder structure: replaced 'standalone' with 'taos'
 - Added a virtual camera based apptest module for nnstreamer repository
 - Refactored to support completely one git-clone procedure
+- Supported two-level policy for CPPcheck facility
+- Added debian packaging for Ubuntu-based TAOS-CI package
 
 ## TAOS-CI 1.0, Aug 2018
 - Support a plug-in interface
