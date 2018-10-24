@@ -6,12 +6,6 @@ The roadmap covers the next year and has the following important milestones, whi
 
 # Upcoming Releases
 
-## TAOS-CI 1.1, Oct 2018
-- add spelling check, [issue #168](https://github.com/nnsuite/TAOS-CI/issues/168)
-- support easy-setting with configuration files
-- changed folder structure: replaced 'standalone' with 'taos'
-- Add nnstreamer apptest module
-- ...
 
 ## TAOS-CI 1.2, Dec 2018
 - Add a module to support gcov/lgov in plugin-base, [issue #126](https://github.com/nnsuite/TAOS-CI/issues/126)
@@ -29,6 +23,14 @@ The roadmap covers the next year and has the following important milestones, whi
 
 
 # Past Releases
+
+## TAOS-CI 1.1, Oct 2018
+- Added spelling module, [issue #168](https://github.com/nnsuite/TAOS-CI/issues/168)
+- Added prohibited-words module
+- Supported easy-setting with configuration files
+- Changed folder structure: replaced 'standalone' with 'taos'
+- Added a virtual camera based apptest module for nnstreamer repository
+- Refactored to support completely one git-clone procedure
 
 ## TAOS-CI 1.0, Aug 2018
 - Support a plug-in interface
