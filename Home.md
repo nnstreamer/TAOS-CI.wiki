@@ -16,9 +16,10 @@ Welcome to the TAOS-CI wiki!
    * https://github.com/leemgs/github-issues-import-ng
 
 ## Demo: Case study
+* How to add new CI module, prohibited-words checker - https://youtu.be/_FvMmvJSBq4
 * How to submit a pull request - https://youtu.be/QJATuClEkZE
 * How to modify an existing CI module, cppcheck -  https://youtu.be/VmU6sre_kx0
-* How to add new CI module, prohibited-words checker - https://youtu.be/J4-lVp63svo
+
 
 
 ## How to re-trigger a PR
