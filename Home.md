@@ -15,7 +15,7 @@ Welcome to the TAOS-CI wiki!
  * A tool to import a github issue and pull request from github enterprise to github.com: 
    * https://github.com/leemgs/github-issues-import-ng
 
-## Demo: Case study
+## Demo (Youtube): Case study
 * How to write new plugin module - https://youtu.be/_FvMmvJSBq4
 * How to submit a pull request on TAOS-CI - https://youtu.be/2L2Hiy1qIdA
 
