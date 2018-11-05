@@ -25,11 +25,11 @@ The picture above shows how the continous integration and deployment are related
 
 
 
-## How to re-trigger a PR
+## How to re-trigger a pull request
 Sometimes, contributors meet unexpected CI failure even though they submit correct PRs. In this case, please re-trigger CI checker by appending `@open sesame mm/dd hh:mm` of your PR title. 
 * Example: [segmentation] update model & change IPC `- @open sesame 08/15 18:27`
 
-## Plug-in modules
+## Supported plug-in modules
 * [TAOS-CI Plug-in Modules](https://github.com/nnsuite/TAOS-CI/wiki/TAOS-CI-Plug-in-Modules)
 
 
