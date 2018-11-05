@@ -1,8 +1,10 @@
 Welcome to the TAOS-CI wiki!
 
 <img src=https://user-images.githubusercontent.com/82404/47061963-d170b600-d20e-11e8-886b-7dffd8f68134.png>
- * red rectangle: It means that the inspection process has to go back to a start point.
- * green rectangle: It means that the inspeciton process can to go to next setp without a return process.
+
+The picture above shows how the continous integration and deployment are related to each inspection process before merging the pull request into a mainline branch (e.g., Master) finally.
+ * Red rectangle: It means that the inspection process has to go back to a start point.
+ * Green rectangle: It means that the inspeciton process can to go to next setp without a return process.
 
 ## Release Plan
  * https://github.com/nnsuite/TAOS-CI/wiki/Release-Plan
