@@ -20,6 +20,7 @@ The picture above shows how the continous integration and deployment are related
    * https://github.com/leemgs/github-issues-import-ng
 
 ## Demo (Youtube): Case study
+* How to install TAOS-CI on Ubuntu PC -  W.I.P
 * How to write new plugin module - https://youtu.be/_FvMmvJSBq4
 * How to submit a pull request on TAOS-CI - https://youtu.be/2L2Hiy1qIdA
 
