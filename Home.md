@@ -4,11 +4,10 @@ Welcome to the TAOS-CI wiki!
 ## Release Note
  * https://github.com/nnsuite/TAOS-CI/wiki/Release-Note
 
-<img src=https://user-images.githubusercontent.com/82404/47061963-d170b600-d20e-11e8-886b-7dffd8f68134.png>
-
-The picture above shows how the continuous integration and deployment are related to each inspection process before merging the pull request into a mainline branch (e.g., Master) finally.
+The picture below shows how the continuous integration and deployment are related to each inspection process before merging the pull request into a mainline branch (e.g., Master) finally.
  * Red rectangle: It means that an inspection process has to go back to a start point.
  * Green rectangle: It means that an inspection process can to go to a next step without a return process.
+<img src=https://user-images.githubusercontent.com/82404/47061963-d170b600-d20e-11e8-886b-7dffd8f68134.png>
 
 
 ## CI Server
