@@ -21,7 +21,7 @@ The picture below shows how the continuous integration and deployment are relate
 
 ## Demo (Youtube): Case study
 * How to install TAOS-CI -  W.I.P (3~4 minutes)
-* How to use web interface - W.I.P (~4 minutes)
+* How to use web interface - https://youtu.be/UdGO6wQXGf4
 * How to write new plugin module - https://youtu.be/_FvMmvJSBq4 (3 minutes)
 * How to submit a pull request on TAOS-CI - https://youtu.be/2L2Hiy1qIdA (4 minutes)
 
