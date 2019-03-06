@@ -6,8 +6,11 @@ The road-map covers the next year and has the following important milestones, wh
 
 # Upcoming Releases
 ## TAOS-CI 1.3, xxx
-- Support Android C/C++ ndk builder (case study: NNStreamer)
-- Support gitlab.com
+- Support Android apk builder as well as C/C++ ndk builder
+- Support gitlab.com additionally
+- Improve Out-of-PR(OOP) killer
+- Add a html generator to give contributors an understandable report 
+- Add a build time recorder to inform contributors of the build time (required for the platform package builder)
 
 # Past Releases
 * https://github.com/nnsuite/TAOS-CI/releases
