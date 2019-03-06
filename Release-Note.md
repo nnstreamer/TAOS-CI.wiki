@@ -4,6 +4,10 @@ This is the current plan what will be done by the current development team. Plea
 
 The road-map covers the next year and has the following important milestones, which are explained in more detail below. 
 
+# Version rule
+* https://github.com/nnsuite/TAOS-CI/blob/master/ci/taos/config/config-environment.sh
+   * VERSION="1.20190225"
+
 # Upcoming Releases
 ## TAOS-CI 1.3, xxx
 - Support Android apk builder as well as C/C++ ndk builder
