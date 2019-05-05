@@ -14,8 +14,8 @@ The picture below shows how the continuous integration and deployment are relate
  * CI Bot ID for webhook API
    * github.com nnsuite-ci account: https://github.com/nnsuite-ci (by Sewon Oh)
    * github.com taos-ci account: https://github.com/taos-ci (email: invain@naver.com)
- * CI Web Server: (Sewon Oh has issued the below hostnames at http://freedns.afraid.org)
-   * http://nnsuite.mooo.com
+ * CI Web Server: (http://freedns.afraid.org)
+   * http://nnsuite.mooo.com (by Geunsik Lim, leemgs@gmail.com)
  * A tool to import a github issue and pull request from github enterprise to github.com: 
    * https://github.com/leemgs/github-issues-import-ng
 
