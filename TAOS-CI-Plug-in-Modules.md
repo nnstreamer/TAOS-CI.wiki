@@ -24,7 +24,8 @@ No | Group | Checker | Author | Description
 18 | Format | sloccount| @leemgs | Count physical source lines of code (SLOC). It is a set of tools for counting physical Source Lines of Code (SLOC) in a large number of languages of a potentially large set of programs.
 19 | Format | misspelling | @leemgs | Check a misspelled statement in a text document file with GNU Aspell. 
 20 | Format | prohibited-words | @leemgs | It to check a prohibited word if there are unnecessary words in the source codes.
-21 | Audit | ... | ... |
+21 | Format | shellcheck | @leemgs | It is to check if shell script files (e.g., .bash, .sh) include syntax errors.
+22 | Audit | ... | ... |
 
 * Todo
 
