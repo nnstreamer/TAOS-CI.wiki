@@ -12,7 +12,7 @@ Sometimes, contributors meet unexpected CI failure even though they submit corre
 
 The picture below shows how the continuous integration and deployment are related to each inspection process before merging the pull request into a mainline branch (e.g., Master) finally.
  * Red rectangle: It means that an inspection process has to go back to a start point.
- * Green rectangle: It means that an inspection process can to go to a next step without a return process.
+ * Green rectangle: It means that an inspection process can to go to the next step without a return process.
 <img src=https://user-images.githubusercontent.com/82404/47061963-d170b600-d20e-11e8-886b-7dffd8f68134.png>
 
 
@@ -22,7 +22,7 @@ The picture below shows how the continuous integration and deployment are relate
    * github.com taos-ci account: https://github.com/taos-ci (email: invain@naver.com)
  * CI Web Server: (http://freedns.afraid.org)
    * http://nnsuite.mooo.com (by Geunsik Lim, leemgs@gmail.com)
- * A tool to import a github issue and pull request from github enterprise to github.com: 
+ * A tool to import a GitHub issue and pull request from GitHub enterprise to github.com: 
    * https://github.com/leemgs/github-issues-import-ng
 
 ## Demo (Youtube): Case study
