@@ -1,5 +1,11 @@
 Welcome to the TAOS-CI wiki!
 
+## Supported plug-in modules
+* [TAOS-CI Plug-in Modules](https://github.com/nnsuite/TAOS-CI/wiki/TAOS-CI-Plug-in-Modules)
+
+## How to re-trigger a pull request
+Sometimes, contributors meet unexpected CI failure even though they submit correct PRs. In this case, please re-trigger CI checker by appending `@open sesame mm/dd hh:mm` of your PR title. 
+* Example: [segmentation] update model & change IPC `- @open sesame 08/15 18:27`
 
 ## Release Note
  * https://github.com/nnsuite/TAOS-CI/wiki/Release-Note
@@ -24,15 +30,6 @@ The picture below shows how the continuous integration and deployment are relate
 * How to use web interface - https://youtu.be/UdGO6wQXGf4 (3 minutes)
 * How to write new plugin module - https://youtu.be/_FvMmvJSBq4 (3 minutes)
 * How to submit a pull request on TAOS-CI - https://youtu.be/2L2Hiy1qIdA (4 minutes)
-
-
-
-## How to re-trigger a pull request
-Sometimes, contributors meet unexpected CI failure even though they submit correct PRs. In this case, please re-trigger CI checker by appending `@open sesame mm/dd hh:mm` of your PR title. 
-* Example: [segmentation] update model & change IPC `- @open sesame 08/15 18:27`
-
-## Supported plug-in modules
-* [TAOS-CI Plug-in Modules](https://github.com/nnsuite/TAOS-CI/wiki/TAOS-CI-Plug-in-Modules)
 
 
 ## Reference
