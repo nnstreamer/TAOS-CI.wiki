@@ -1,5 +1,5 @@
 There are three groups as follows to support continuous integration among merging, build, and running.
-* Category: Format (before a build), Audit (building and after a build)
+* Category: prebuild (before a build), postbuild(building and after a build)
 * Running
 
 No | Group | Checker | Author | Description
