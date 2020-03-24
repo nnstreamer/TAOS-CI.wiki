@@ -23,6 +23,7 @@ The picture below shows how the continuous integration and deployment are relate
    * http://nnsuite.mooo.com (by DongJo Chae)
  * A tool to import a GitHub issue and pull request from GitHub enterprise to github.com: 
    * https://github.com/leemgs/github-issues-import-ng
+ * Coverity Scan: https://scan.coverity.com/projects/nnsuite-nnstreamer?tab=project_settings (leemgs@gmail.com)
 
 ## Demo (Youtube): Case study
 * How to install TAOS-CI -  https://youtu.be/fukF50siIGM (3 minutes)
