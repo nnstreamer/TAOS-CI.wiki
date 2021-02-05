@@ -27,7 +27,7 @@ No | Group | Checker | Author | Description
 21 | prebuild | shellcheck | @leemgs | It is to check if shell script files (e.g., .bash, .sh) include syntax errors.
 22 | prebuild | flawfinder | @leemgs | It is a general-purpose scanner for finding and reporting upon potential security problems in both C and C++ source code. If you are interested in the OSS security tools, please visit [HERE](https://dwheeler.com/essays/static-analysis-tools.html).
 23 | prebuild | coverity | @leemgs | It is to examine the static analysis of C/C++ source code and reports potential issues. Coverity Scan is a free static-analysis cloud-based service for the open-source community. The tool analyzes over 3900 open-source projects and is integrated with GitHub and Travis CI. 
-24 | postbuild | yocto-kas | @anyj0527 | It checks [kas](https://github.com/siemens/kas) based yocto clean build. This could be used for your custom layers and recipes.
+24 | postbuild | yocto-kas | @anyj0527 | It checks [kas](https://github.com/siemens/kas) based yocto clean build. This could be used as CI for your custom layers and recipes.
 25 | postbuild | ... | ... |
 
 * Todo
