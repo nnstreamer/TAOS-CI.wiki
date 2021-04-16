@@ -5,7 +5,7 @@ Welcome to the TAOS-CI wiki!
 
 ## How to re-trigger a pull request
 Sometimes, contributors meet unexpected CI failure even though they submit correct PRs. In this case, please re-trigger CI checker by appending `@open sesame mm/dd hh:mm` of your PR title. 
-* Example: [segmentation] update model & change IPC `- @open sesame 08/15 18:27`
+* Example: [segmentation] update model & change IPC - **@open sesame 08/15 18:27**
 
 ## Release Note
  * https://github.com/nnsuite/TAOS-CI/wiki/Release-Note
@@ -18,12 +18,12 @@ The picture below shows how the continuous integration and deployment are relate
 
 ## CI Server
  * CI Bot ID for webhook API
-   * github.com account taos-ci: https://github.com/taos-ci (email: invain@naver.com)
+   * github.com account taos-ci: https://github.com/taos-ci (by Geunsik Lim, email: invain@naver.com)
  * CI Web Server: (http://freedns.afraid.org)
    * http://nnsuite.mooo.com (by DongJo Chae)
  * A tool to import a GitHub issue and pull request from GitHub enterprise to github.com: 
    * https://github.com/leemgs/github-issues-import-ng
- * Coverity Scan: https://scan.coverity.com/projects/nnsuite-nnstreamer?tab=project_settings (leemgs@gmail.com)
+ * Coverity Scan: https://scan.coverity.com/projects/nnsuite-nnstreamer?tab=project_settings (by 장기찬)
 
 ## Demo (Youtube): Case study
 * How to install TAOS-CI -  https://youtu.be/fukF50siIGM (3 minutes)
